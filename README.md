@@ -55,8 +55,8 @@ These steps are simple enough for anyone to follow!
 ### **1️⃣ Clone the Repository**
 Open your terminal (Command Prompt or PowerShell) and run:
 ```bash
-git clone https://github.com/MOHAMMEDFAISALSM/OnlineBankingSystem.git
-cd OnlineBankingSystem
+git clone https://github.com/MOHAMMEDFAISALSM/online_banking_system_todo
+cd online_banking_system_todo
 ```
 
 ### **2️⃣ Install Dependencies**
